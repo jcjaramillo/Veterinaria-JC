@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css" integrity="sha384-CfCrinSRH2IR6a4e6fy2q6ioOX7O6Mtm1L9vRvFZ1trBncWmMePhzvafv7oIcWiW" crossorigin="anonymous">
+    <!--CDN iconos bootstrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--link css-->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Veterinaria JC</title>
+    <!--icon-->
+    <link rel="icon" type="image/x-icon" href="img/huella_icon.png">
+
+  </head>
+  <body>
+
+    <!--ENCABEZADO-->
+
+    <header class="text-center py-4" style="background-image :url('/img/fondo-header.avif'); background-size: cover; background-position:center;">
+      <h1 class="titulo-circulo text-primary mb-0 p-4 fs-7 fw-bold">Veterinaria JC</h1>
+    </header>
+
+    <!--NAV-->
+
+    <nav class="navbar navbar-expand-md bg-body-tertiary p-3" id="menu">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+          <a class="navbar-brand" href="index.html">
+            <span class="text-primary fs-5 fw-bold">Veterinaria JC</span>
+          </a>
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#seccion-contacto">Contacto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#equipo">Equipo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="email" placeholder="Ingresa tu email" aria-label="email"/>
+            <button class="btn btn-primary bt-primary-outline-success" type="button">Agenda hora para tu mascota</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!--SLIDER-->
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active" data-bs-interval = "3000">
+          <img src="img/slider1.jpg" class="d-block w-100" alt="slider1">
+        </div>
+        <div class="carousel-item" data-bs-interval = "3000">
+          <img src="img/slider2.jpg" class="d-block w-100" alt="slider2">
+        </div>
+        <div class="carousel-item" data-bs-interval = "3000">
+          <img src="img/slider3.jpg" class="d-block w-100" alt="slider3">
+        </div>
+
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!--INTRODUCCION-->
+
+    <section class="w-50 mx-auto text-center pt-5" id="intro">
+      <h1 class="p-3 fs-2 border-top border-3">Una Veterinaria unica para todas tus<span class="text-primary"> Mascotas</span></h1>
+      <p class="p-3 fs-4"><span class="text-primary">Veterinaria JC</span> es el lugar donde te ayudamos con cualquier problema con tu mascota</p>
+    </section>
+
+    <!--SERVICIOS-->
+    
+    <section class="container-fluid">
+      <div class="row w-75 mx-auto servicio-fila">
+        <div class="col-lg-6 col-md-12 col-sm-12 d-flex my-5 imagen-wrap">
+          <img src="img/cuidado-general.jpg" alt="cuidado-general" width="180" height="160">
+          <div>
+            <h3 class="fs-7 mt-4 px-4 pb-1 text-primary">Chequeo General</h3>
+            <p class="px-4">Atención de enfermedades, medicina interna y emisión de certificados de salud</p>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-12 col-sm-12 d-flex my-5 imagen-wrap">
+          <img src="img/vacunacion y desparacitacion.jpg" alt="vacunacion" width="180" height="160">
+          <div>
+            <h3 class="fs-7 mt-4 px-4 pb-1 text-primary">Vacuna antirrabica y desparacitacion</h3>
+            <p class="px-4">Proteccion contra antirrabica y desparasitacion para el cuidado de tu mascota</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row w-75 mx-auto servicio-fila">
+        <div class="col-lg-6 col-md-12 col-sm-12 d-flex my-5 imagen-wrap">
+          <img src="img/urgencia.jpg" alt="Urgencias" width="180" height="160">
+          <div>
+            <h3 class="fs-7 mt-4 px-4 pb-1 text-primary">Urgencias y Hospitalización</h3>
+            <p class="px-4">Atención de emergencias las 24 horas, internación, monitoreo intensivo y tratamientos de enfermedades infecciosas</p>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-12 col-sm-12 d-flex my-5 imagen-wrap">
+          <img src="img/especialidades.jpg" alt="Especialidades" width="180" height="160">
+          <div>
+            <h3 class="fs-7 mt-4 px-4 pb-1 text-primary">Especialidades</h3>
+            <p class="px-4">Odontología (limpieza dental), dermatología, etología (comportamiento) y asesoría nutricional</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!--EQUIPO-->
+
+    <section>
+      <div class="w-75 m-auto text-center" id="equipo">
+        <h1 class="mb-5 fs-2"><span class="text-primary"> Equipo pequeño con grandes resultados</span></h1>
+        <p class="fs-4">Tenemos a los veterinarios mas preparados en cada area
+          comprometidos al servicio con cada cliente
+        </p>
+      </div>
+      <div class="mt-5 text-center">
+        <img class="img-fluid" src="img/equipo.avif" alt="equipo">
+      </div>
+
+      <div id="locacion" class="border-top border-2">
+        <div class="mapa"></div>
+        <div>
+          <div class="wrapper">
+            <h2>Estamos ubicados en Valparaiso Playa Ancha</h2>
+            <h2 class="text-primary mb-4" id="typewriter"></h2>
+            <p class="fs-5 text-body">La ubicacion es centrica en la ciudad ya que la mayoria 
+              de mascotas enfermas y/o que necesitan atencion se ha
+              visto mas que nada en ese lugar.Encuentranos a unos pasos de la
+              Plaza Waddington.Visitanos ante cualquier inquietud !.</p>
+            <section class="d-flex" id="estadisticas">
+              <div>
+                <p class="text-primary fs-5">300</p>
+                <p>Consultas al mes</p>
+              </div>
+              <div>
+                <p class="text-primary fs-5">100%</p>
+                <p>Certificado</p>
+              </div>
+              <div>
+                <p class="text-primary fs-5">27</p>
+                <p>Profesionales</p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--FORMULARIO BG-->
+
+    <section id="seccion-contacto" class="border-bottom border-secondary border-2">
+      <div id="bg-contacto">
+        <!--getwaves.io-->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+          <path fill="#0099ff" fill-opacity="1" d="M0,0L18.5,5.3C36.9,11,
+          74,21,111,64C147.7,107,185,181,222,208C258.5,235,295,213,332,
+          186.7C369.2,160,406,128,443,144C480,160,517,224,554,256C590.8,
+          288,628,288,665,266.7C701.5,245,738,203,775,165.3C812.3,128,849,
+          96,886,112C923.1,128,960,192,997,234.7C1033.8,277,1071,299,1108,
+          272C1144.6,245,1182,171,1218,122.7C1255.4,75,1292,53,1329,
+          48C1366.2,43,1403,53,1422,58.7L1440,64L1440,320L1421.5,
+          320C1403.1,320,1366,320,1329,320C1292.3,320,1255,320,1218,
+          320C1181.5,320,1145,320,1108,320C1070.8,320,1034,320,997,320C960,
+          320,923,320,886,320C849.2,320,812,320,775,320C738.5,320,702,320,
+          665,320C627.7,320,591,320,554,320C516.9,320,480,320,443,
+          320C406.2,320,369,320,332,320C295.4,320,258,320,222,320C184.6,320,
+          148,320,111,320C73.8,320,37,320,18,320L0,320Z"></path></svg>
+      </div>
+
+      <!--FORMULARIO-->
+
+      <div class="container" id="contenedor-formulario">
+        <div id="titulo-formulario" class="text-center mb-4">
+          <div><img src="img/contacto.jpg" alt="Contacto" class="img-fluid"></div>
+          <h2>Contacto</h2>
+          <p class="fs-5">Estamos al servicio de tus mascotas</p>
+        </div>
+        <form action="" method="post">
+          <div class="mb-3">
+            <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="nombre@ejemplo.com" required>
+          </div>
+          <div class="mb-3">
+            <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="mb-3">
+            <input type="tel" class="form-control" id="tel" placeholder="Tu telefono" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" placeholder="Escribe tu mensaje"></textarea required>
+          </div>
+          <div class="mb-3">
+            <button type="button" class="btn btn-primary w-100 fs-5">Enviar mensaje</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!--FOOTER-->
+
+    <footer class="w-100 d-flex align-items-center justify-content-center flex-wrap">
+      <p class="fs-5 px-3 pt-3">Veterinaria JC &copy; Derechos Reservados 2026</p>
+      <div id="iconos">
+        <a href="http://facebook.com" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook"></i></a>
+        <a href="http://whatsapp.com" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+        <a href="http://instagram.cl" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i></a>
+      </div>
+      </div>
+    </footer>
+    <div class="imagen-footer">
+      <img src="img/cat1.gif" alt="cat1">
+    </div>
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!--CDN typewriter-->
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <!--efecto typewriter-->
+    <script src="main.js"></script>
+  </body>
+</html>
